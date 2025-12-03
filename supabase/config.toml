@@ -1,0 +1,13 @@
+project_id = "ejzalcggcbfvdgguvani"
+
+[functions.google-maps-search]
+verify_jwt = false
+
+[functions.whatsapp-session]
+verify_jwt = false
+
+[functions.whatsapp-send]
+verify_jwt = false
+
+[functions.get-maps-config]
+verify_jwt = false
